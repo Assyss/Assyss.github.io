@@ -1,0 +1,19 @@
+{
+  "name": "Bruno Assis Pereira — Portfolio",
+  "short_name": "Bruno Assis",
+  "description": "Data Scientist, Business Intelligence Analyst e Full Stack Developer",
+  "start_url": "/Assyss.github.io/",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/Assyss.github.io/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "pt-BR"
+}

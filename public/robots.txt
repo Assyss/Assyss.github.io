@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://assyss.github.io/Assyss.github.io/sitemap.xml
